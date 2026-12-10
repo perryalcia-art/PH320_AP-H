@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An introduction to public works and their connection to community health.">
+    <title>Public Works | Alcia Perry-Hilaire</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .public-works-topics {
+            display: grid;
+            gap: 16px;
+            margin: 24px 0;
+        }
+
+        .public-works-topic {
+            padding: 18px 20px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: #f7faf8;
+        }
+
+        .public-works-topic h2 {
+            margin: 0 0 6px;
+            font-size: 1.15rem;
+        }
+
+        .public-works-topic p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        @media (min-width: 620px) {
+            .public-works-topics {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="topbar" aria-label="Main navigation">
+        <a class="wordmark" href="index.html">Alcia Perry-Hilaire</a>
+        <details class="nav-menu">
+            <summary class="menu-toggle">
+                <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Menu</span>
+            </summary>
+            <div class="nav-links">
+                <a href="index.html#work">Selected work</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="index.html">Home</a>
+            </div>
+        </details>
+    </nav>
+
+    <main class="article-shell">
+        <p class="eyebrow">Community health · Infrastructure</p>
+        <h1>Public Works</h1>
+        <p>Public works includes the infrastructure and services communities rely on every day. Safe water, sanitation, transportation, and public spaces can shape health, safety, access, and opportunity.</p>
+
+        <h2>A public health perspective</h2>
+        <p>Public health considers how shared systems affect people’s daily conditions—not only individual choices. Reliable services and accessible infrastructure can support community well-being, while gaps in access can create barriers and unequal burdens.</p>
+
+        <div class="public-works-topics" aria-label="Public works topics">
+            <section class="public-works-topic">
+                <h2>Essential services</h2>
+                <p>Water, sanitation, drainage, and waste services help protect health and support safe neighborhoods.</p>
+            </section>
+            <section class="public-works-topic">
+                <h2>Transportation and access</h2>
+                <p>Streets, sidewalks, and public transportation connect people with work, education, care, and other resources.</p>
+            </section>
+            <section class="public-works-topic">
+                <h2>Public spaces</h2>
+                <p>Parks and shared outdoor spaces can create opportunities for recreation, connection, and community life.</p>
+            </section>
+            <section class="public-works-topic">
+                <h2>Equity in planning</h2>
+                <p>Considering who benefits, who faces barriers, and whose needs are represented is part of building healthier communities.</p>
+            </section>
+        </div>
+
+        <footer class="article-footer">
+            <p>Alcia Perry-Hilaire · Community Health Portfolio</p>
+            <a href="index.html">Home</a>
+        </footer>
+    </main>
+</body>
+</html>
