@@ -3,35 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="An introduction to public works and their connection to community health.">
-    <title>Public Works | Alcia Perry-Hilaire</title>
+    <meta name="description" content="LinkedIn posts by Alcia Perry-Hilaire on public health, mental health, sleep health, and data literacy.">
+    <title>LinkedIn Posts | Alcia Perry-Hilaire</title>
     <link rel="stylesheet" href="styles.css">
     <style>
-        .public-works-topics {
+        .linkedin-posts {
             display: grid;
             gap: 16px;
             margin: 24px 0;
         }
 
-        .public-works-topic {
-            padding: 18px 20px;
+        .linkedin-post {
+            padding: 24px;
             border: 1px solid var(--line);
             border-radius: 12px;
             background: #f7faf8;
         }
 
-        .public-works-topic h2 {
-            margin: 0 0 6px;
-            font-size: 1.15rem;
+        .linkedin-post h2 {
+            margin: 0 0 10px;
+            font-size: 1.25rem;
         }
 
-        .public-works-topic p {
+        .linkedin-post p {
             margin: 0;
             color: var(--muted);
         }
 
+        .post-tags {
+            margin: 14px 0 18px !important;
+            color: var(--teal) !important;
+            font-size: 0.82rem;
+            font-weight: 650;
+        }
+
+        .post-link {
+            display: inline-block;
+            margin-top: 18px;
+            color: var(--teal);
+            font-weight: 750;
+            text-decoration: none;
+        }
+
+        .post-link:hover,
+        .post-link:focus-visible {
+            text-decoration: underline;
+        }
+
         @media (min-width: 620px) {
-            .public-works-topics {
+            .linkedin-posts {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
         }
@@ -55,30 +75,24 @@
     </nav>
 
     <main class="article-shell">
-        <p class="eyebrow">Community health · Infrastructure</p>
-        <h1>Public Works</h1>
-        <p>Public works includes the infrastructure and services communities rely on every day. Safe water, sanitation, transportation, and public spaces can shape health, safety, access, and opportunity.</p>
+        <p class="eyebrow">LinkedIn · Public health insights</p>
+        <h1>LinkedIn Posts</h1>
+        <p>Selected posts from my LinkedIn account about public health, student wellness, and applied data analysis.</p>
 
-        <h2>A public health perspective</h2>
-        <p>Public health considers how shared systems affect people’s daily conditions—not only individual choices. Reliable services and accessible infrastructure can support community well-being, while gaps in access can create barriers and unequal burdens.</p>
+        <div class="linkedin-posts" aria-label="LinkedIn posts">
+            <article class="linkedin-post">
+                <h2>Finding Patterns in Mental-Health Data</h2>
+                <p>Does age influence mental distress? This post explains how regression analysis can reveal patterns across a set of observations and why every dot represents a person and a different experience.</p>
+                <p class="post-tags">#PublicHealth #MentalHealth #RegressionAnalysis #DataLiteracy #Statistics</p>
+                <a class="post-link" href="https://lnkd.in/p/gsqfdZ_7" target="_blank" rel="noopener noreferrer">View on LinkedIn →</a>
+            </article>
 
-        <div class="public-works-topics" aria-label="Public works topics">
-            <section class="public-works-topic">
-                <h2>Essential services</h2>
-                <p>Water, sanitation, drainage, and waste services help protect health and support safe neighborhoods.</p>
-            </section>
-            <section class="public-works-topic">
-                <h2>Transportation and access</h2>
-                <p>Streets, sidewalks, and public transportation connect people with work, education, care, and other resources.</p>
-            </section>
-            <section class="public-works-topic">
-                <h2>Public spaces</h2>
-                <p>Parks and shared outdoor spaces can create opportunities for recreation, connection, and community life.</p>
-            </section>
-            <section class="public-works-topic">
-                <h2>Equity in planning</h2>
-                <p>Considering who benefits, who faces barriers, and whose needs are represented is part of building healthier communities.</p>
-            </section>
+            <article class="linkedin-post">
+                <h2>Sleep Deprivation and Student Well-Being</h2>
+                <p>Sleep deprivation can affect attention, memory, learning, and decision-making. This post discusses findings from a classroom pilot survey of 29 York College students and the limits of generalizing from a small study.</p>
+                <p class="post-tags">#PublicHealth #CommunityHealth #SleepHealth #StudentWellness #HealthEducation</p>
+                <a class="post-link" href="https://lnkd.in/p/gEFrxQ-G" target="_blank" rel="noopener noreferrer">View on LinkedIn →</a>
+            </article>
         </div>
 
         <footer class="article-footer">
