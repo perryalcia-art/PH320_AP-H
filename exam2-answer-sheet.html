@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam 2 Answer Sheet | Alcia Perry-Hilaire</title>
+    <style>
+        :root {
+            --ink: #172b3a;
+            --muted: #526574;
+            --teal: #176b70;
+            --mint: #e9f3f1;
+            --line: #dce5e5;
+            --paper: #f5f7f5;
+            --white: #fff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.65;
+        }
+
+        main {
+            width: min(820px, calc(100% - 32px));
+            margin: 32px auto;
+            padding: 44px clamp(22px, 6vw, 64px);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--white);
+            box-shadow: 0 12px 30px #173a3a12;
+        }
+
+        .top-link {
+            color: var(--teal);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .eyebrow {
+            margin: 28px 0 8px;
+            color: var(--teal);
+            font-size: 0.76rem;
+            font-weight: 750;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: clamp(2rem, 5vw, 2.75rem);
+            line-height: 1.15;
+            letter-spacing: -0.035em;
+        }
+
+        .intro {
+            margin: 0 0 28px;
+            color: var(--muted);
+        }
+
+        h2 {
+            margin: 38px 0 18px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--line);
+            font-size: 1.55rem;
+        }
+
+        .question {
+            margin: 22px 0 0;
+            padding: 22px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            break-inside: avoid;
+        }
+
+        .question h3 {
+            margin: 0 0 12px;
+            font-size: 1.12rem;
+        }
+
+        .answer {
+            margin: 0;
+        }
+
+        .answer p {
+            margin: 8px 0;
+        }
+
+        .label {
+            color: var(--teal);
+            font-weight: 750;
+        }
+
+        .model {
+            margin-top: 12px;
+            padding: 14px 16px;
+            border-left: 4px solid var(--teal);
+            background: var(--mint);
+        }
+
+        footer {
+            margin-top: 38px;
+            padding-top: 18px;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 0.88rem;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            main {
+                width: 100%;
+                margin: 0;
+                padding: 24px;
+                border: 0;
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .top-link {
+                display: none;
+            }
+
+            h2 {
+                margin-top: 24px;
+            }
+
+            .question {
+                margin-top: 14px;
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <a class="top-link" href="index.html">← Back to portfolio</a>
+        <p class="eyebrow">PH 320 · Exam 2 practice</p>
+        <h1>Answer Sheet</h1>
+        <p class="intro">Model answers for the practice exam. Use these only after writing your own answers first.</p>
+
+        <h2>Part One: Reading Output</h2>
+
+        <section class="question">
+            <h3>1. Campus sleep quality: living on campus vs. commuting</h3>
+            <div class="answer">
+                <p><span class="label">Direction:</span> Students living on campus reported higher sleep quality than commuters.</p>
+                <p><span class="label">Size:</span> The on-campus mean was 7.50 and the commuter mean was 5.92, a 1.58-point difference on the 0–10 scale.</p>
+                <p><span class="label">Belief:</span> The difference was statistically significant (p = .000), so the sample provides evidence for a group difference rather than a difference likely caused only by chance.</p>
+                <p class="model">On-campus students reported a 1.58-point higher average sleep-quality rating than commuting students, and this difference was statistically significant.</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>2. Campus gym use vs. sleep quality</h3>
+            <div class="answer">
+                <p><span class="label">Direction:</span> Students who used the gym reported higher sleep quality than students who did not use the gym.</p>
+                <p><span class="label">Size:</span> The difference was 0.40 points: 6.10 compared with 5.70.</p>
+                <p><span class="label">Belief:</span> The difference was not statistically significant (p = .214).</p>
+                <p><span class="label">What this does not tell us:</span> It does not prove that gym use and non-use produce identical sleep-quality ratings. It means this sample did not provide enough evidence to rule out chance, so a real difference may still exist.</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>3. Hours worked and hours slept</h3>
+            <div class="answer">
+                <p><span class="label">Direction:</span> The relationship was negative: adults who worked more hours tended to sleep fewer hours.</p>
+                <p><span class="label">Size:</span> The association was moderate or fairly strong for these data (r = −0.44). The slope was b = −0.051, with n = 62.</p>
+                <p><span class="label">Belief:</span> The relationship was statistically significant (p = .012).</p>
+                <p><span class="label">Meaning of b:</span> For every additional hour worked per week, predicted sleep decreased by about 0.051 hour. An additional 10 work hours per week was associated with about 0.51 fewer hours of sleep.</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>4. Fruit and vegetable servings vs. five servings</h3>
+            <div class="answer">
+                <p><span class="label">Test:</span> One-sample t-test, because the county mean of 2.80 servings was compared with one fixed benchmark of five servings.</p>
+                <p><span class="label">Direction:</span> Residents averaged fewer than five daily servings.</p>
+                <p><span class="label">Size:</span> The mean was 2.80 servings, 2.20 servings below the benchmark of 5.00.</p>
+                <p><span class="label">Belief:</span> The difference was statistically significant (p = .000), so it is unlikely to be explained only by chance.</p>
+            </div>
+        </section>
+
+        <h2>Part Two: Claims That Go Too Far</h2>
+
+        <section class="question">
+            <h3>5. “Exercise reduces stress”</h3>
+            <div class="answer">
+                <p><span class="label">Does the claim hold?</span> No.</p>
+                <p><span class="label">Problems:</span> This was a one-time observational survey. Regression shows an association, not that exercise changed stress. It also cannot show that employer-funded gym memberships would lower workplace stress.</p>
+                <p><span class="label">Fair sentence:</span> “People who reported exercising more days per week tended to report lower stress ratings in this cross-sectional survey (r = −0.28, b = −0.21, p = .000); this result does not establish that exercise causes stress to fall.”</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>6. “Our nutrition program lowers cholesterol”</h3>
+            <div class="answer">
+                <p><span class="label">Does the claim hold?</span> Not by itself.</p>
+                <p><span class="label">Problem:</span> The program participants and non-enrolled patients were not randomly assigned. They may have differed before the program, and factors such as baseline cholesterol, diet, medication, income, or motivation could explain the 14-point difference.</p>
+                <p><span class="label">Need to know:</span> Whether the groups were comparable at the start, how they were assigned or selected, whether baseline cholesterol and other relevant factors were measured and adjusted, and whether the outcome was collected similarly for both groups.</p>
+                <p><span class="label">Fair sentence:</span> “At the end of the year, patients who completed the program had a mean cholesterol level 14 points lower than patients who did not enroll (182 vs. 196, p = .002), but the study does not by itself prove that the program caused the difference.”</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>7. Coded averages for general health</h3>
+            <div class="answer">
+                <p><span class="label">Problem:</span> Excellent, good, fair, and poor are ordered categories, not equal-interval numbers. Averaging the codes treats unequal category steps as though they are evenly spaced. A lower coded average does not necessarily mean that average health improved or declined without checking category proportions.</p>
+                <p><span class="label">What to report instead:</span> Report the percentage or number of respondents in each health category for both years, then compare the distributions or the percent in a specific category such as excellent or poor.</p>
+                <p><span class="label">Fair sentence:</span> “The percentage of respondents choosing excellent, good, fair, and poor should be compared across years; an average of ordinal category codes should not be used as a health measure.”</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>8. Night shift work and sleep problems nationwide</h3>
+            <div class="answer">
+                <p><span class="label">Does the claim hold?</span> No.</p>
+                <p><span class="label">Problem 1:</span> The result is based on nurses at one hospital, so it cannot support a claim about nurses nationwide.</p>
+                <p><span class="label">Problem 2:</span> Day-shift and night-shift nurses were already in different groups. The 1.4-point difference shows an association, not that night-shift work caused sleep problems.</p>
+                <p><span class="label">Fair sentence:</span> “Night-shift nurses at this one hospital reported a mean sleep-problem score 1.4 points higher than day-shift nurses (6.2 vs. 4.8, p = .030). This study supports an association in this setting, not a nationwide causal conclusion.”</p>
+            </div>
+        </section>
+
+        <h2>Part Three: Design and Data</h2>
+
+        <section class="question">
+            <h3>9. Textbook grants and grade point averages</h3>
+            <div class="answer">
+                <p><span class="label">Test:</span> Independent-samples t-test. The study compares two separate groups: students who received grants and students who did not.</p>
+                <p><span class="label">When a paired test would be possible:</span> The same students would need to be measured twice, such as GPA before and after grant receipt, or each student would need to be matched with a comparable student in the other group and the two GPAs analyzed as pairs.</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>10. Nineteen of 50 sleep answers were not plain numbers</h3>
+            <div class="answer">
+                <p><span class="label">Option 1 — exclude 19:</span> Analyze only the 31 plain-number answers. This reduces sample size and statistical power and may introduce bias if the excluded answers differ systematically.</p>
+                <p><span class="label">Option 2 — treat unclear answers as missing:</span> Keep the records but do not include these answers in numerical calculations. This is transparent but also reduces usable data and may introduce bias.</p>
+                <p><span class="label">Option 3 — convert answers with a documented rule:</span> Use midpoints for ranges, for example “6-7” as 6.5, and use a documented estimate for phrased answers such as “about 7.” This keeps more respondents but adds measurement assumptions.</p>
+                <p><span class="label">Best study choice:</span> Preserve the most defensible data by using a written conversion rule for clear ranges and estimates, code genuinely ambiguous answers as missing, and report a sensitivity analysis. Excluding 38% of responses simply because they are not formatted as numbers would discard too much information.</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>11. Screen time and anxiety</h3>
+            <div class="answer">
+                <p><span class="label">Significant vs. strong:</span> Significant means p = .044 is below .05, so the sample provides evidence of a relationship. It does not describe the size or importance of the relationship.</p>
+                <p><span class="label">Strength:</span> r = .19 shows a weak positive association. For each additional hour of screen time per day, the predicted anxiety score increased by only b = .04 points.</p>
+                <p><span class="label">Large-sample point:</span> With n = 110, a large sample can detect a small relationship as statistically significant.</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>12. Riverside has the highest number of asthma cases</h3>
+            <div class="answer">
+                <p>Before describing Riverside as having an asthma problem, the article needs neighborhood population size and age distribution, the period of measurement, how cases were identified and reported, and whether the comparison uses the same reporting system.</p>
+                <p>The important measure would be a rate, such as asthma cases per 1,000 or 100,000 residents, rather than the raw number alone. Riverside may have the largest number because it has the largest population or because it has more complete reporting. The raw counts do not show asthma burden or prevalence.</p>
+            </div>
+        </section>
+
+        <h2>Part Four: Your Own Work</h2>
+
+        <section class="question">
+            <h3>13. Two limitations of the class survey</h3>
+            <div class="answer">
+                <p><span class="label">Limitation 1:</span> Convenience and small sample size. We received responses from 29 students on one afternoon, so the people who happened to be present and willing may not represent all York College students or all students in general.</p>
+                <p><span class="label">Limitation 2:</span> One-time observational data. The survey used self-reported answers at a single point in time, so it can identify associations but cannot show cause and effect or represent change over time.</p>
+            </div>
+        </section>
+
+        <section class="question">
+            <h3>14. Does the survey prove that working hurts students’ mental health?</h3>
+            <div class="answer">
+                <p>No, it does not prove that working hurts students’ mental health. Working students reported lower mental-health ratings on average than nonworking students: 5.20 compared with 7.00, a 1.80-point difference.</p>
+                <p>The difference was statistically significant (p = .020), so the sample provides evidence of an association. However, this was an observational convenience survey, and students who work may differ from students who do not in many other ways.</p>
+                <p>The fair conclusion is that working and lower mental-health ratings were associated in this one-time sample, but the survey cannot establish that work caused lower ratings or explain why.</p>
+            </div>
+        </section>
+
+        <footer>
+            <strong>Scoring reminder:</strong> State what is wrong and write the fair sentence. Naming only the problem earns only part of the credit.
+        </footer>
+    </main>
+</body>
+</html>
