@@ -119,7 +119,9 @@ summary:focus-visible {
     display: grid;
     gap: 4px;
     min-width: min(280px, calc(100vw - 32px));
+    max-height: min(70vh, 30rem);
     padding: 8px;
+    overflow-y: auto;
     border: 1px solid var(--line);
     border-radius: 10px;
     background: var(--white);
