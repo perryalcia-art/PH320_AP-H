@@ -210,6 +210,14 @@
             font-weight: 700;
         }
 
+        .table-note {
+            margin: 10px 0 0;
+            color: #3c4a58;
+            font-family: "Courier New", monospace;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+
         .table-wrap {
             width: 100%;
             overflow-x: auto;
@@ -243,9 +251,8 @@
             text-transform: uppercase;
         }
 
-        td:not(:first-child),
-        th:not(:first-child) {
-            text-align: center;
+        td,
+        th {
             white-space: nowrap;
         }
 
@@ -264,41 +271,20 @@
 
         tbody td {
             background: #fff7c2 !important;
+            color: #111;
         }
 
         tbody td:last-child {
             background: #dff2d8 !important;
-            color: #176b3a;
-        }
-
-        .independent-section table td:nth-child(1),
-        .independent-section table td:nth-child(2),
-        .one-sample-section table td:nth-child(1),
-        .one-sample-section table td:nth-child(2) {
-            color: #26384a;
-        }
-
-        .independent-section table td:nth-child(3),
-        .one-sample-section table td:nth-child(3) {
-            color: #9f2d2d;
-        }
-
-        .independent-section table td:nth-child(4),
-        .one-sample-section table td:nth-child(4) {
-            color: #0f1b2a;
-        }
-
-        .regression-section table td:nth-child(1),
-        .regression-section table td:nth-child(2) {
-            color: #26384a;
-        }
-
-        .regression-section table td:nth-child(3) {
-            color: #9f2d2d;
-        }
-
-        .regression-section table td:nth-child(4) {
             color: #111;
+        }
+
+        .regression-section tbody td:last-child {
+            background: #fff7c2 !important;
+        }
+
+        .regression-section tbody td:nth-child(3) {
+            background: #dff2d8 !important;
         }
 
         .write-up {
@@ -407,22 +393,23 @@
 
             <article class="analysis-card">
                 <h3>Do York students sleep less than the recommended 7 hours?</h3>
-                <p class="method">One-sample t-test · sleep hours compared with 7 hours · n = 29</p>
+                <p class="method">one-sample · Students (n = 29) · compared with 7-hour benchmark</p>
                 <div class="table-wrap">
                     <table>
                         <thead>
                             <tr>
-                                <th scope="col">Mean 1: Students</th>
-                                <th scope="col">Mean 2: Benchmark</th>
+                                <th scope="col">Mean 1</th>
+                                <th scope="col">Mean 2</th>
                                 <th scope="col">Difference</th>
                                 <th scope="col">p-value</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr><td>5.95 hours</td><td>7.00 hours</td><td>−1.05 hours</td><td>&lt; .001</td></tr>
+                            <tr><td>5.95</td><td>7.00</td><td>-1.05</td><td>&lt; 0.001</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="table-note">Mean 1 = Student sample · Mean 2 = 7-hour benchmark</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Students averaged less sleep than the 7-hour benchmark.</p>
                     <p><strong>Size:</strong> The sample mean was 1.05 hours below the benchmark.</p>
@@ -439,11 +426,12 @@
 
             <article class="analysis-card">
                 <h3>Do students who work sleep less than students who don’t?</h3>
-                <p class="method">Do you work? · Yes: 15 · No: 14 · outcome: sleep hours</p>
+                <p class="method">independent · Do you work? (15 yes, 14 no) · compared on sleep hours</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>5.47 hours</td><td>6.46 hours</td><td>−1.00 hour</td><td>.018</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>5.47</td><td>6.46</td><td>-1.00</td><td>0.018</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Working students reported less sleep than nonworking students.</p>
                     <p><strong>Size:</strong> The Yes group averaged 1.00 hour less sleep (difference = −1.00).</p>
@@ -454,11 +442,12 @@
 
             <article class="analysis-card">
                 <h3>Do students who work rate their mental health differently from students who don’t?</h3>
-                <p class="method">Do you work? · Yes: 15 · No: 14 · outcome: mental-health rating (0–10)</p>
+                <p class="method">independent · Do you work? (15 yes, 14 no) · compared on mental-health rating (0-10)</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>5.20</td><td>7.00</td><td>−1.80</td><td>.020</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>5.20</td><td>7.00</td><td>-1.80</td><td>0.020</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Working students gave lower mental-health ratings than nonworking students.</p>
                     <p><strong>Size:</strong> The Yes group’s mean was 1.80 points lower (difference = −1.80).</p>
@@ -469,11 +458,12 @@
 
             <article class="analysis-card">
                 <h3>Are students who exercise older or younger?</h3>
-                <p class="method">Exercise 5+ days? · Yes: 12 · No: 16 · outcome: age in years</p>
+                <p class="method">independent · Do you exercise 5+ days? (12 yes, 16 no) · compared on age (years)</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>22.67 years</td><td>28.38 years</td><td>−5.71 years</td><td>.147</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>22.67</td><td>28.38</td><td>-5.71</td><td>0.147</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Students who exercised 5 or more days were younger on average than those who exercised fewer days.</p>
                     <p><strong>Size:</strong> The Yes group was 5.71 years younger on average (difference = −5.71 years).</p>
@@ -484,11 +474,12 @@
 
             <article class="analysis-card">
                 <h3>Are students who exercise more or less affected by their financial situation?</h3>
-                <p class="method">Exercise 5+ days? · Yes: 12 · No: 17 · outcome: financial impact (0–10)</p>
+                <p class="method">independent · Do you exercise 5+ days? (12 yes, 17 no) · compared on financial impact (0-10)</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>4.92</td><td>6.71</td><td>−1.79</td><td>.172</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>4.92</td><td>6.71</td><td>-1.79</td><td>0.172</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Students who exercised 5 or more days reported lower financial-impact scores than those who exercised fewer days.</p>
                     <p><strong>Size:</strong> The Yes group’s mean was 1.79 points lower (difference = −1.79).</p>
@@ -499,11 +490,12 @@
 
             <article class="analysis-card">
                 <h3>Do students who exercise spend more or less time on coursework?</h3>
-                <p class="method">Exercise 5+ days? · Yes: 12 · No: 17 · outcome: coursework hours</p>
+                <p class="method">independent · Do you exercise 5+ days? (12 yes, 17 no) · compared on coursework hours</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>12.33 hours</td><td>20.29 hours</td><td>−7.96 hours</td><td>.257</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>12.33</td><td>20.29</td><td>-7.96</td><td>0.257</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Students who exercised 5 or more days reported fewer coursework hours than those who exercised fewer days.</p>
                     <p><strong>Size:</strong> The Yes group averaged 7.96 fewer coursework hours (difference = −7.96).</p>
@@ -514,11 +506,12 @@
 
             <article class="analysis-card">
                 <h3>Are working students more affected by their financial situation?</h3>
-                <p class="method">Do you work? · Yes: 15 · No: 14 · outcome: financial impact (0–10)</p>
+                <p class="method">independent · Do you work? (15 yes, 14 no) · compared on financial impact (0-10)</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>6.60</td><td>5.29</td><td>+1.31</td><td>.312</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>6.60</td><td>5.29</td><td>+1.31</td><td>0.312</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Working students reported higher financial-impact scores than nonworking students.</p>
                     <p><strong>Size:</strong> The Yes group’s mean was 1.31 points higher (difference = +1.31).</p>
@@ -529,11 +522,12 @@
 
             <article class="analysis-card">
                 <h3>Are working students older than non-working students?</h3>
-                <p class="method">Do you work? · Yes: 14 · No: 14 · outcome: age in years</p>
+                <p class="method">independent · Do you work? (14 yes, 14 no) · compared on age (years)</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>24.71 years</td><td>27.14 years</td><td>−2.43 years</td><td>.540</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>24.71</td><td>27.14</td><td>-2.43</td><td>0.540</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Working students were younger on average than nonworking students.</p>
                     <p><strong>Size:</strong> The Yes group was 2.43 years younger on average (difference = −2.43 years).</p>
@@ -544,11 +538,12 @@
 
             <article class="analysis-card">
                 <h3>Do students who exercise sleep more?</h3>
-                <p class="method">Exercise 5+ days? · Yes: 12 · No: 17 · outcome: sleep hours</p>
+                <p class="method">independent · Do you exercise 5+ days? (12 yes, 17 no) · compared on sleep hours</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>6.00 hours</td><td>5.91 hours</td><td>+0.09 hour</td><td>.844</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>6.00</td><td>5.91</td><td>+0.09</td><td>0.844</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Students who exercised 5 or more days reported slightly more sleep.</p>
                     <p><strong>Size:</strong> The Yes group averaged 0.09 more sleep hours (difference = +0.09).</p>
@@ -559,11 +554,12 @@
 
             <article class="analysis-card">
                 <h3>Do students who exercise rate their mental health higher?</h3>
-                <p class="method">Exercise 5+ days? · Yes: 12 · No: 17 · outcome: mental-health rating (0–10)</p>
+                <p class="method">independent · Do you exercise 5+ days? (12 yes, 17 no) · compared on mental-health rating (0-10)</p>
                 <div class="table-wrap"><table>
-                    <thead><tr><th scope="col">Mean 1: Yes</th><th scope="col">Mean 2: No</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
-                    <tbody><tr><td>6.00</td><td>6.12</td><td>−0.12</td><td>.887</td></tr></tbody>
+                    <thead><tr><th scope="col">Mean 1</th><th scope="col">Mean 2</th><th scope="col">Difference</th><th scope="col">p-value</th></tr></thead>
+                    <tbody><tr><td>6.00</td><td>6.12</td><td>-0.12</td><td>0.887</td></tr></tbody>
                 </table></div>
+                <p class="table-note">Mean 1 = Yes group · Mean 2 = No group</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> Students who exercised 5 or more days gave slightly lower mental-health ratings.</p>
                     <p><strong>Size:</strong> The Yes group’s mean was 0.12 points lower (difference = −0.12).</p>
@@ -583,8 +579,9 @@
                 <p class="method">Predictor: financial impact (0–10) · outcome: coursework hours · n = 29</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>+.38</td><td>2.0531</td><td>.039</td><td>29</td></tr></tbody>
+                    <tbody><tr><td>+.38</td><td>2.0531</td><td>0.039</td><td>29</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was positive; higher financial-impact ratings tended to occur with more coursework hours.</p>
                     <p><strong>Size:</strong> The association was moderate (r = +.38); coursework increased an estimated 2.0531 hours per one-point increase in financial impact (b = 2.0531).</p>
@@ -598,8 +595,9 @@
                 <p class="method">Predictor: coursework hours · outcome: sleep hours · n = 29</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>+.38</td><td>0.0240</td><td>.043</td><td>29</td></tr></tbody>
+                    <tbody><tr><td>+.38</td><td>0.0240</td><td>0.043</td><td>29</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was positive, so more coursework hours tended to occur with slightly more—not less—sleep.</p>
                     <p><strong>Size:</strong> The association was moderate (r = +.38); sleep increased an estimated 0.0240 hours per additional coursework hour (b = 0.0240).</p>
@@ -613,8 +611,9 @@
                 <p class="method">Predictor: age in years · outcome: mental-health rating (0–10) · n = 28</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>+.38</td><td>0.0799</td><td>.045</td><td>28</td></tr></tbody>
+                    <tbody><tr><td>+.38</td><td>0.0799</td><td>0.045</td><td>28</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was positive; older age tended to occur with higher mental-health ratings.</p>
                     <p><strong>Size:</strong> The association was moderate (r = +.38); the rating increased an estimated 0.0799 points per additional year of age (b = 0.0799).</p>
@@ -628,8 +627,9 @@
                 <p class="method">Predictor: financial impact (0–10) · outcome: sleep hours · n = 29</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>−.26</td><td>−0.0878</td><td>.173</td><td>29</td></tr></tbody>
+                    <tbody><tr><td>−.26</td><td>−0.0878</td><td>0.173</td><td>29</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was negative; higher financial-impact ratings tended to occur with fewer sleep hours.</p>
                     <p><strong>Size:</strong> The association was weak (r = −.26); sleep decreased an estimated 0.0878 hours per one-point increase in financial impact (b = −0.0878).</p>
@@ -643,8 +643,9 @@
                 <p class="method">Predictor: financial impact (0–10) · outcome: mental-health rating (0–10) · n = 29</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>−.21</td><td>−0.1327</td><td>.266</td><td>29</td></tr></tbody>
+                    <tbody><tr><td>−.21</td><td>−0.1327</td><td>0.266</td><td>29</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was negative; higher financial-impact ratings tended to occur with lower mental-health ratings.</p>
                     <p><strong>Size:</strong> The association was weak (r = −.21); the rating decreased an estimated 0.1327 points per one-point increase in financial impact (b = −0.1327).</p>
@@ -658,8 +659,9 @@
                 <p class="method">Predictor: coursework hours · outcome: mental-health rating (0–10) · n = 29</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>−.13</td><td>−0.0151</td><td>.502</td><td>29</td></tr></tbody>
+                    <tbody><tr><td>−.13</td><td>−0.0151</td><td>0.502</td><td>29</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was negative; more coursework hours tended to occur with slightly lower mental-health ratings.</p>
                     <p><strong>Size:</strong> The association was weak (r = −.13); the rating decreased an estimated 0.0151 points per additional coursework hour (b = −0.0151).</p>
@@ -673,8 +675,9 @@
                 <p class="method">Predictor: age in years · outcome: coursework hours · n = 28</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>+.08</td><td>0.1487</td><td>.679</td><td>28</td></tr></tbody>
+                    <tbody><tr><td>+.08</td><td>0.1487</td><td>0.679</td><td>28</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was positive; older age tended to occur with slightly more coursework hours.</p>
                     <p><strong>Size:</strong> The association was weak (r = +.08); coursework increased an estimated 0.1487 hours per additional year of age (b = 0.1487).</p>
@@ -688,8 +691,9 @@
                 <p class="method">Predictor: age in years · outcome: sleep hours · n = 28</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>−.07</td><td>−0.0078</td><td>.730</td><td>28</td></tr></tbody>
+                    <tbody><tr><td>−.07</td><td>−0.0078</td><td>0.730</td><td>28</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was negative; older age tended to occur with slightly fewer sleep hours.</p>
                     <p><strong>Size:</strong> The association was weak (r = −.07); sleep decreased an estimated 0.0078 hours per additional year of age (b = −0.0078).</p>
@@ -703,8 +707,9 @@
                 <p class="method">Predictor: sleep hours · outcome: mental-health rating (0–10) · n = 29</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>+.06</td><td>0.1089</td><td>.761</td><td>29</td></tr></tbody>
+                    <tbody><tr><td>+.06</td><td>0.1089</td><td>0.761</td><td>29</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was positive; more sleep tended to occur with slightly higher mental-health ratings.</p>
                     <p><strong>Size:</strong> The association was weak (r = +.06); the rating increased an estimated 0.1089 points per additional sleep hour (b = 0.1089).</p>
@@ -718,8 +723,9 @@
                 <p class="method">Predictor: age in years · outcome: financial impact (0–10) · n = 28</p>
                 <div class="table-wrap"><table>
                     <thead><tr><th scope="col">r</th><th scope="col">b</th><th scope="col">p-value</th><th scope="col">n</th></tr></thead>
-                    <tbody><tr><td>−.02</td><td>−0.0058</td><td>.930</td><td>28</td></tr></tbody>
+                    <tbody><tr><td>−.02</td><td>−0.0058</td><td>0.930</td><td>28</td></tr></tbody>
                 </table></div>
+                <p class="table-note">r = correlation · b = slope · p-value = significance · n = sample size</p>
                 <div class="write-up">
                     <p><strong>Direction:</strong> The relationship was very slightly negative; older age tended to occur with marginally lower financial-impact ratings.</p>
                     <p><strong>Size:</strong> The association was weak (r = −.02); the rating decreased an estimated 0.0058 points per additional year of age (b = −0.0058).</p>
